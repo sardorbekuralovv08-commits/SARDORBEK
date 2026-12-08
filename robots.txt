@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sardorbekuralovv08-commits.github.io/SARDORBEK/sitemap.xml
